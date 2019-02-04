@@ -30,9 +30,9 @@ The details of all facilities and services which must be monitored by the LAIS a
 
 **High Level Design:** 
 
+The following is a very basic design of the components of the LAIS: 
 
-
-
+![](https://github.com/meinaoria/LAIS-Capstone-Proj/blob/master/High%20Level%20Design.png)
 
 **Tools:**
 
