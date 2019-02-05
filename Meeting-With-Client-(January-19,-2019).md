@@ -1,6 +1,7 @@
-During the first meeting with our client, Gilles Laframboise, we took note of many requirements and posed several questions to Gilles. The following are questions and answers we noted down during the meeting: 
+_During the first meeting with our client, Gilles Laframboise, we took note of many requirements and posed several questions to Gilles. The following are questions and answers we noted down during the meeting: _
 
 **Systems shown in UI:**
+
 Q. Who will be updating the status’ of the systems?
 A. AOCC control center members.
 
@@ -18,7 +19,8 @@ A. Green : systems are functioning properly
    Yellow:
    Red: Systems are not functioning 
 
-**Customizations: **
+**Customizations:**
+
 Q. Why do you need to be able to customize the app? 
 A. To add or remove systems like elevators or escalators if they are physically removed or new systems are added in the airport.
 
@@ -39,6 +41,7 @@ A. For now, messages should not be stored; once a new message is added, the curr
 **User credentials:**
 
 **User roles:**
+
 Q. Is the system only going to be used by: managers and employees? Will managers and employees have the same view of the web application? 
 A. AOCC member accounts will have Read/Write access:
 	- Change the status of systems
@@ -49,7 +52,8 @@ A. AOCC member accounts will have Read/Write access:
 			- Read the message
 
 
-**Style Questions: **
+**Style Questions:**
+
 Q. What do you mean by a futuristic design for the web app? 
 A. Client provided examples of a systems monitoring UI 
 
@@ -57,6 +61,7 @@ Q. Would you like the messages to be listed under each system? Too specific?
 A. Messages will be shown on a single space on the web-site. There should be a limit for characters in a message. Only one message should be shown at a time. When a new message is written, the old message should be deleted. 
 
 **Other requirements obtained from meeting:**
+
 The web application must support both French and English languages.
 The web application must be responsive to different screen sizes (and work on mobile platforms). 
 The web application must be hosted on a non-airport server.
