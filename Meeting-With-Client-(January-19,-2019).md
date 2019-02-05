@@ -3,7 +3,8 @@ During the first meeting with our client, Gilles Laframboise, we took note of ma
 ### **Systems shown in UI:**
 
 Q. Who will be updating the status’ of the systems?
- A. AOCC control center members.
+
+A. AOCC control center members.
 
 Q. What specific details/information would you like the UI to show about a system?
 A. The statuses of all the elevators, escalators. Bridges (& their 3 components), baggage carousel 
