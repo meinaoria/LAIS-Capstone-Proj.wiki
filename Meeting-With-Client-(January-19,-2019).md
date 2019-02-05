@@ -1,6 +1,6 @@
-_During the first meeting with our client, Gilles Laframboise, we took note of many requirements and posed several questions to Gilles. The following are questions and answers we noted down during the meeting: _
+## During the first meeting with our client, Gilles Laframboise, we took note of many requirements and posed several questions to Gilles. The following are questions and answers we noted down during the meeting:
 
-**Systems shown in UI:**
+## **Systems shown in UI:**
 
 Q. Who will be updating the status’ of the systems?
 A. AOCC control center members.
@@ -62,7 +62,7 @@ A. Messages will be shown on a single space on the web-site. There should be a l
 
 **Other requirements obtained from meeting:**
 
-The web application must support both French and English languages.
-The web application must be responsive to different screen sizes (and work on mobile platforms). 
-The web application must be hosted on a non-airport server.
+* The web application must support both French and English languages.
+* The web application must be responsive to different screen sizes (and work on mobile platforms). 
+* The web application must be hosted on a non-airport server.
 
