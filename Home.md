@@ -4,6 +4,7 @@ Welcome to the wiki for the Live Airport Information System (LAIS).
 * **[First Meeting](https://github.com/meinaoria/LAIS-Capstone-Proj/wiki/Meeting-With-Client-(January-19,-2019))**
 * **[Second Meeting](https://github.com/meinaoria/LAIS-Capstone-Proj/wiki/Meeting-(Saturday,-March-9,-2019))**
 * **[UI Mockups](https://github.com/meinaoria/LAIS-Capstone-Proj/wiki/UI-Mockups)**
+* **[Schema Diagram](https://github.com/meinaoria/LAIS-Capstone-Proj/wiki/DB-Schema-Diagram)
 
 
 
