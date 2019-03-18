@@ -31,7 +31,9 @@ The Live Airport Information System (LAIS) is to be used by both Airport and Air
 
 **Tools:**
 
+* Django Web Framework 2.1
 * Python Version 3.7.2
-* Django Web Framework 
-* MySQL 
+* PostgreSQL 11.2
+* pgAdmin 4
+* PyCharm
 
