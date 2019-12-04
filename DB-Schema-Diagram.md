@@ -6,4 +6,4 @@
 
 ### Updated diagram
 
-![Updated Diagram] (https://user-images.githubusercontent.com/30033079/70159343-bff2a380-1686-11ea-981d-0583e8e474c3.png)
+![Updated Diagram](https://user-images.githubusercontent.com/30033079/70159343-bff2a380-1686-11ea-981d-0583e8e474c3.png)
